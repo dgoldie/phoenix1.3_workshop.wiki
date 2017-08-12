@@ -1,6 +1,6 @@
 Workshop #1 - In this first workshop we focused on many new features:
 ### Contexts
-Basically, the methods to access the resource are put in the context rather than the schema.
+Basically, the methods to access the resource go in the context rather than the schema.
 ### New Generators
 Generating a resource without attributes creates tests that fail.
 
@@ -13,7 +13,8 @@ Best to add attributes:
 ### Fallback controller
 ### JSON Api
 ### Test Watch
-
+Add the library, then run in a separate terminal
+`mix test.watch`
 
 
 
