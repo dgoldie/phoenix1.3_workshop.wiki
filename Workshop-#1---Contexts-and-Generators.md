@@ -19,11 +19,11 @@ The generator created a get_user! method that calls a Repo.get!.
 It seemed to work better with a Repo.get, so we added a different getter.
 
 `  def get_user!(id), do: Repo.get!(User, id)`
-  `def get_user(id) do`
-   `case Repo.get(User, id) do`
-     `nil  -> {:error, :not_found}`
-     `user -> {:ok, user}`
-   `end`
+  `def get_user(id) do
+   case Repo.get(User, id) do
+     nil  -> {:error, :not_found}
+     user -> {:ok, user}
+   end`
 
 ### Test Watch
 Add the library, then run in a separate terminal
