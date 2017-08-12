@@ -11,6 +11,7 @@ Best to add attributes:
 `mix phx.gen.html Accounts User users name:string email:string bio:string number_of_pets:integer`
 
 ### Fallback controller
+That seems straight forward and much needed.
 ### JSON Api
 Creating a separate controller for API calls seemed best.
 There is a question about the best way to handle a 404 from a show action.
