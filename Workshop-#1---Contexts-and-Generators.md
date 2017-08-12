@@ -30,7 +30,7 @@ Accounts context:
 ````
 
 ```elixir
-\#/api/user_controller.ex
+#/api/user_controller.ex
   def show(conn, %{"id" => id}) do
     with {:ok, %User{} = user} <- Accounts.get_user(id),
     do: render(conn, "show.json", user: user)
