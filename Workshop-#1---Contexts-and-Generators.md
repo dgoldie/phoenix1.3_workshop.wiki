@@ -12,6 +12,8 @@ Best to add attributes:
 
 ### Fallback controller
 ### JSON Api
+Creating a separate controller for API calls seemed best.
+There is a question about the best way to handle a 404 from a show action.
 ### Test Watch
 Add the library, then run in a separate terminal
 `mix test.watch`
