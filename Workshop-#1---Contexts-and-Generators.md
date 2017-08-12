@@ -16,6 +16,7 @@ Creating a separate controller for API calls seemed best.
 
 There is a question about the best way to handle a 404 from a show action.
 The generator created a get_user! method that calls a Repo.get!. 
+
 It seemed to work better with a Repo.get, so we added a different getter.
 
 ```elixir
