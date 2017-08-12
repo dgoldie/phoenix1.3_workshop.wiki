@@ -19,6 +19,7 @@ The generator created a get_user! method that calls a Repo.get!.
 
 It seemed to work better with a Repo.get, so we added a different getter.
 
+Accounts context:
 ```elixir
   def get_user!(id), do: Repo.get!(User, id)
   def get_user(id) do
@@ -26,6 +27,13 @@ It seemed to work better with a Repo.get, so we added a different getter.
      nil  -> {:error, :not_found}
      user -> {:ok, user}
    end
+````
+show action
+```elixir
+  def show(conn, %{"id" => id}) do
+    with {:ok, %User{} = user} <- Accounts.get_user(id),
+    do: render(conn, "show.json", user: user)
+  end
 ````
 
 ### Test Watch
