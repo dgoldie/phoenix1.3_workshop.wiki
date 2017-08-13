@@ -1,4 +1,7 @@
 Workshop #1 - In this first workshop we focused on many new features. Here we list some lessons learned.
+
+Created DevApp
+
 ### Contexts
 Basically, the methods to access the resource go in the context rather than the schema.
 ### New Generators
