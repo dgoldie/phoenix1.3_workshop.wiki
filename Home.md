@@ -6,7 +6,7 @@ This is a series of Workshops by the [Elixir / Erlang Silicon Valley](https://ww
 investigating best practices to use with the new Phoenix release.
 
 ### Apps Created
-1. DevApp
-2. CoverUmbrella
-3. RomanNumerals
+1. DevApp         - phoenix 1.3 app with a context, api and html endpoints and an ajax call.
+2. Cover.Umbrella - phoenix umbrella app with context that has nested resources.
+3. RomanNumerals  - mix umbrella app with several sub apps.
 
